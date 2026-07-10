@@ -44,3 +44,8 @@ example
 
 # environment
 .env
+backend/.venv/
+backend/.env/
+
+#workspace
+*.code-workspace
